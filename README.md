@@ -65,7 +65,7 @@ Setiap baris menampilkan format: `Nama Bagian — x/y (z%)`.
 - Di-hosting menggunakan **GitHub Pages**
 - Tema UI: dark mode, layout kartu (cards) + progress bar
 
-   [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/) [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/) [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 
 ## Credit
 > 𝕋𝕣𝕚 𝕙𝕒𝕣𝕥𝕠𝕟𝕠
